@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Sepatu Online</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+        .produk {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            padding: 15px;
+            text-align: center;
+        }
+        .card img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        .harga {
+            color: #e74c3c;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .jenis {
+            font-size: 14px;
+            color: #555;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .maps {
+            margin-top: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Toko Sepatu Online</h1>
+        <p>Sepatu Berkualitas dengan Harga Terjangkau</p>
+    </header>
+
+    <div class="container">
+        <h2>Katalog Produk</h2>
+        <div class="produk">
+            <div class="card">
+                <img src="c:\Users\LENOVO\Documents\Gambar WhatsApp 2025-09-25 pukul 03.25.13_cf2101a6 VANS.jpg" alt="Sepatu Sneakers">
+                <h3>Sepatu Sneakers Casual</h3>
+                <p class="jenis">Jenis: Sneakers</p>
+                <p class="harga">Rp 350.000</p>
+            </div>
+
+            <div class="card">
+                <img src="c:\Users\LENOVO\Documents\Gambar WhatsApp 2025-09-25 pukul 03.25.12_8aec4378 NIKE.jpg" alt="Sepatu Olahraga">
+                <h3>Sepatu Running Sport</h3>
+                <p class="jenis">Jenis: Olahraga</p>
+                <p class="harga">Rp 420.000</p>
+            </div>
+
+            <div class="card">
+                <img src="c:\Users\LENOVO\Documents\Gambar WhatsApp 2025-09-25 pukul 03.25.13_f69c3437 FORMAL.jpg" alt="Sepatu Formal">
+                <h3>Sepatu Kulit Formal</h3>
+                <p class="jenis">Jenis: Formal</p>
+                <p class="harga">Rp 580.000</p>
+            </div>
+        </div>
+
+        <div class="maps">
+            <h2>Lokasi Toko Kami</h2>
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.53425897112!2d106.82655597499153!3d-6.194163460702527!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5d3e5e1e6f5%3A0x2c6f5a03f2a9!2sGrand%20Indonesia%20Mall!5e0!3m2!1sid!2sid!4v1693400000000!5m2!1sid!2sid" 
+                width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Toko Sepatu Online - All Rights Reserved</p>
+    </footer>
+</body>
+</html>
